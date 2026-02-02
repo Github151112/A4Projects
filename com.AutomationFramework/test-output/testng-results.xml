@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Register sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[login successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-02T18:03:29 IST" name="Suite" finished-at="2026-02-02T18:04:20 IST" duration-ms="51156">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T18:03:29 IST" name="Test" finished-at="2026-02-02T18:04:20 IST" duration-ms="51156">
+      <class name="com.learningTestng.WorkingWithGet">
+        <test-method signature="main()[pri:0, instance:com.learningTestng.WorkingWithGet@1ca3b418]" started-at="2026-02-02T18:03:48 IST" name="main" finished-at="2026-02-02T18:03:51 IST" duration-ms="2845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- com.learningTestng.WorkingWithGet -->
+      <class name="com.learningTestng.AutomateDelhiMetro">
+        <test-method signature="delhi()[pri:0, instance:com.learningTestng.AutomateDelhiMetro@15bb5034]" started-at="2026-02-02T18:03:29 IST" name="delhi" finished-at="2026-02-02T18:03:48 IST" duration-ms="19226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delhi -->
+      </class> <!-- com.learningTestng.AutomateDelhiMetro -->
+      <class name="com.learningTestng.LearningTestNg">
+        <test-method signature="register()[pri:0, instance:com.learningTestng.LearningTestNg@235ecd9f]" started-at="2026-02-02T18:03:48 IST" name="register" finished-at="2026-02-02T18:03:48 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Register sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="login()[pri:0, instance:com.learningTestng.LearningTestNg@235ecd9f]" started-at="2026-02-02T18:03:48 IST" name="login" finished-at="2026-02-02T18:03:48 IST" depends-on-methods="com.learningTestng.LearningTestNg.register" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[login successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- com.learningTestng.LearningTestNg -->
+      <class name="com.learningTestng.AutomateBlinkit">
+        <test-method signature="blinkit()[pri:0, instance:com.learningTestng.AutomateBlinkit@58cbafc2]" started-at="2026-02-02T18:03:51 IST" name="blinkit" finished-at="2026-02-02T18:04:20 IST" duration-ms="28982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- blinkit -->
+      </class> <!-- com.learningTestng.AutomateBlinkit -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

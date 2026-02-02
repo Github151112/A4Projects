@@ -1,0 +1,16 @@
+package com.datadrivenframeworkl;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class ReadDataFromExcel {
+	
+	static String filePath  = "./src/main/resources/TestData/A4Data.xlsx";
+	
+	public static void main(String[] args) throws FileNotFoundException {
+		
+		FileInputStream file = new FileInputStream(filePath);
+		
+	}
+
+}

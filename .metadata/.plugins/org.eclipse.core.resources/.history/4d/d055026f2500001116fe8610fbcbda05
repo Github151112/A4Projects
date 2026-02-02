@@ -1,0 +1,10 @@
+package com.datadrivenframeworkl;
+
+public class FileUtility {
+	
+	public static void readDataFromProperty()
+	{
+		
+	}
+
+}

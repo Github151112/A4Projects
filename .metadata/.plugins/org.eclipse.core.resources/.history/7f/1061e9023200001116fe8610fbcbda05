@@ -1,0 +1,17 @@
+package com.learningTestng;
+
+import org.testng.Reporter;
+import org.testng.annotations.Test;
+
+public class LearningTestNg {
+	@Test
+	public void login() {
+		Reporter.log("login successfully",true);
+	}
+
+	@Test
+	public void register() {
+		Reporter.log("Register sucessfully",true);
+	}
+
+}

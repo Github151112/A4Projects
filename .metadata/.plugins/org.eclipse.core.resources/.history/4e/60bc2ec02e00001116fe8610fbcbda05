@@ -1,0 +1,15 @@
+
+
+package com.ModularDrivenFrameworj;
+
+public class PostLike {
+	
+	public static void main(String[] args) {
+		
+		LoginPage lp = new LoginPage(null);
+		lp.getEmailTextField().sendKeys("ihgf");
+		lp.getPasswordTextField().sendKeys("fdfv");
+		lp.getLoginButton().click();
+	}
+
+}

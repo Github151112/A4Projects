@@ -1,0 +1,10 @@
+package com.SearchContextMethod;
+
+public class WorkingWithMultipleWebElements {
+	
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

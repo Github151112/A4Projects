@@ -1,0 +1,16 @@
+package com.datadrivenframeworkl;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class FileUtility {
+	
+	public static void readDataFromProperty(String filepath,String key)
+	{
+		FileInputStream file = new FileInputStream(path);
+		Properties p = new Properties();
+		p.load(file);
+		p.getProperty("browser");
+	}
+
+}

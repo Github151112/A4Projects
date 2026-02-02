@@ -1,0 +1,10 @@
+package com.webdrivermethods;
+
+public class WorkingWithCloseAndQuit {
+	
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

@@ -1,0 +1,20 @@
+package com.datadrivenframeworkl;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+import org.apache.poi.ss.usermodel.WorkbookFactory;
+
+public class ReadDataFromExcel {
+	
+	static String filePath  = "./src/main/resources/TestData/A4Data.xlsx";
+	
+	public static void main(String[] args) throws EncryptedDocumentException, IOException {
+		
+		FileInputStream file = new FileInputStream(filePath);
+		WorkbookFactory.create(file);
+		
+	}
+
+}

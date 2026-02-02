@@ -1,0 +1,34 @@
+package com.SearchContextMethod;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class AutomateBlinkit {
+	
+	public static void main(String[] args) {
+		
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://blinkit.com/s/?q=vegetables");
+		
+		
+		String productName = "//div[@class='tw-text-300 tw-font-semibold tw-line-clamp-2']";
+		
+		List<WebElement> vegetables = driver.findElements(By.xpath(productName));
+		
+		for(WebElement veg:vegetables)
+		{
+			String name = veg.getText();
+			String pricexpath = "//div[text()='Cauliflower (Phool Gobhi)']/../../..//div[@class='tw-text-200 tw-font-semibold']";
+		}
+		
+		
+		
+		
+	}
+
+}

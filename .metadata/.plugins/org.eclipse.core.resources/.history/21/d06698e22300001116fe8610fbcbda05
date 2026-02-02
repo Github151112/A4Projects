@@ -1,0 +1,15 @@
+package com.datadrivenframeworkl;
+
+import java.io.FileInputStream;
+
+public class ReadDataFromProperty {
+	
+	static String path = "./src/main/resources/TestData/Data.properties";
+	
+	public static void main(String[] args) {
+		
+		FileInputStream file = new FileInputStream()
+	}
+	
+
+}

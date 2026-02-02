@@ -1,0 +1,16 @@
+package com.ModularDrivenFrameworj;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+public class LoginPage {
+
+	@FindBy(id = "email")
+	private WebElement emailTextField;
+
+	@FindBy(id = "pass")
+	private WebElement passwordTextField;
+
+	@FindBy(name = "login")
+	private WebElement loginButton;
+}

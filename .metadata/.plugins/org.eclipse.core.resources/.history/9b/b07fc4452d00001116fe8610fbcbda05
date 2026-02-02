@@ -1,0 +1,29 @@
+package com.ModularDrivenFrameworj;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LoginSteps {
+	
+	public static void main(String[] args) {
+		
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://www.facebook.com");
+		
+		LoginPage lp = new LoginPage();
+		lp.getEmailTextField().sendKeys("uhygtfd");
+		lp.getPasswordTextField().sendKeys("hygfd");
+		lp.getLoginButton().click();
+		
+		
+	
+		
+		
+		
+		
+		
+		
+		}
+
+}

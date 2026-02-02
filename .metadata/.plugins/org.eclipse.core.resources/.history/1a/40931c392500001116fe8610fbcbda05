@@ -1,0 +1,28 @@
+package com.datadrivenframeworkl;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Properties;
+
+public class ReadDataFromProperty {
+	
+	static String path = "./src/main/resources/TestData/Data.properties";
+	
+	public static void main(String[] args) throws IOException {
+		
+		
+		
+		
+		FileInputStream file = new FileInputStream(path);
+		Properties p = new Properties();
+		p.load(file);
+		String browser = p.getProperty("browser");
+		System.out.println(browser);
+		String url = p.getProperty("url");
+		System.out.println(url);
+		
+		
+	}
+	
+
+}
