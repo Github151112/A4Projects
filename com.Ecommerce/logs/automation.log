@@ -1,0 +1,21 @@
+2026-02-04 20:09:13 [main] INFO  BaseTest - browser setup
+2026-02-04 20:09:17 [main] INFO  BaseTest - browser launched successfully
+2026-02-04 20:09:17 [main] INFO  BaseTest - maximize browser
+2026-02-04 20:09:17 [main] INFO  BaseTest - url launched successfully
+2026-02-04 20:09:23 [main] INFO  BaseTest - landing page displayed
+2026-02-04 20:09:24 [main] INFO  BaseTest - register page displayed
+2026-02-04 20:09:25 [main] INFO  BaseTest - register successfully
+2026-02-04 20:09:25 [main] INFO  BaseTest - register successfully
+2026-02-04 20:09:26 [main] INFO  BaseTest - browser closed sucessfully
+2026-02-04 20:10:20 [main] INFO  BaseTest - browser setup
+2026-02-04 20:10:22 [main] INFO  BaseTest - browser launched successfully
+2026-02-04 20:10:22 [main] INFO  BaseTest - maximize browser
+2026-02-04 20:10:22 [main] INFO  BaseTest - url launched successfully
+2026-02-04 20:10:28 [main] INFO  BaseTest - landing page displayed
+2026-02-04 20:10:29 [main] INFO  BaseTest - browser closed sucessfully
+2026-02-04 21:53:22 [main] INFO  BaseTest - browser setup
+2026-02-04 21:53:37 [main] INFO  BaseTest - browser launched successfully
+2026-02-04 21:53:38 [main] INFO  BaseTest - maximize browser
+2026-02-04 21:53:38 [main] INFO  BaseTest - url launched successfully
+2026-02-04 21:53:42 [main] INFO  BaseTest - landing page displayed
+2026-02-04 21:53:43 [main] INFO  BaseTest - browser closed sucessfully

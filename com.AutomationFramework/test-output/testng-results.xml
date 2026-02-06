@@ -1,51 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
     <line>
-      <![CDATA[Register sucessfully]]>
+      <![CDATA[before suite]]>
     </line>
     <line>
-      <![CDATA[login successfully]]>
+      <![CDATA[before test]]>
+    </line>
+    <line>
+      <![CDATA[before class]]>
+    </line>
+    <line>
+      <![CDATA[before method]]>
+    </line>
+    <line>
+      <![CDATA[test script 1]]>
+    </line>
+    <line>
+      <![CDATA[after method]]>
+    </line>
+    <line>
+      <![CDATA[before method]]>
+    </line>
+    <line>
+      <![CDATA[test script 2]]>
+    </line>
+    <line>
+      <![CDATA[after method]]>
+    </line>
+    <line>
+      <![CDATA[after class]]>
+    </line>
+    <line>
+      <![CDATA[after test]]>
+    </line>
+    <line>
+      <![CDATA[after suite]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-02-02T18:03:29 IST" name="Suite" finished-at="2026-02-02T18:04:20 IST" duration-ms="51156">
+  <suite started-at="2026-02-02T18:22:23 IST" name="Default suite" finished-at="2026-02-02T18:22:23 IST" duration-ms="102">
     <groups>
     </groups>
-    <test started-at="2026-02-02T18:03:29 IST" name="Test" finished-at="2026-02-02T18:04:20 IST" duration-ms="51156">
-      <class name="com.learningTestng.WorkingWithGet">
-        <test-method signature="main()[pri:0, instance:com.learningTestng.WorkingWithGet@1ca3b418]" started-at="2026-02-02T18:03:48 IST" name="main" finished-at="2026-02-02T18:03:51 IST" duration-ms="2845" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- main -->
-      </class> <!-- com.learningTestng.WorkingWithGet -->
-      <class name="com.learningTestng.AutomateDelhiMetro">
-        <test-method signature="delhi()[pri:0, instance:com.learningTestng.AutomateDelhiMetro@15bb5034]" started-at="2026-02-02T18:03:29 IST" name="delhi" finished-at="2026-02-02T18:03:48 IST" duration-ms="19226" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- delhi -->
-      </class> <!-- com.learningTestng.AutomateDelhiMetro -->
-      <class name="com.learningTestng.LearningTestNg">
-        <test-method signature="register()[pri:0, instance:com.learningTestng.LearningTestNg@235ecd9f]" started-at="2026-02-02T18:03:48 IST" name="register" finished-at="2026-02-02T18:03:48 IST" duration-ms="5" status="PASS">
+    <test started-at="2026-02-02T18:22:23 IST" name="Default test" finished-at="2026-02-02T18:22:23 IST" duration-ms="102">
+      <class name="com.learningTestng.ConfiguartionAnnotation">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="beforeSuite" finished-at="2026-02-02T18:22:23 IST" duration-ms="27" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[Register sucessfully]]>
+              <![CDATA[before suite]]>
             </line>
           </reporter-output>
-        </test-method> <!-- register -->
-        <test-method signature="login()[pri:0, instance:com.learningTestng.LearningTestNg@235ecd9f]" started-at="2026-02-02T18:03:48 IST" name="login" finished-at="2026-02-02T18:03:48 IST" depends-on-methods="com.learningTestng.LearningTestNg.register" duration-ms="2" status="PASS">
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="beforetest" finished-at="2026-02-02T18:22:23 IST" duration-ms="3" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[login successfully]]>
+              <![CDATA[before test]]>
             </line>
           </reporter-output>
-        </test-method> <!-- login -->
-      </class> <!-- com.learningTestng.LearningTestNg -->
-      <class name="com.learningTestng.AutomateBlinkit">
-        <test-method signature="blinkit()[pri:0, instance:com.learningTestng.AutomateBlinkit@58cbafc2]" started-at="2026-02-02T18:03:51 IST" name="blinkit" finished-at="2026-02-02T18:04:20 IST" duration-ms="28982" status="PASS">
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="beforeClass" finished-at="2026-02-02T18:22:23 IST" duration-ms="2" status="PASS">
           <reporter-output>
+            <line>
+              <![CDATA[before class]]>
+            </line>
           </reporter-output>
-        </test-method> <!-- blinkit -->
-      </class> <!-- com.learningTestng.AutomateBlinkit -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="beforemethod" finished-at="2026-02-02T18:22:23 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[before method]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test1()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="test1" finished-at="2026-02-02T18:22:23 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test script 1]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="aftermethod" finished-at="2026-02-02T18:22:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[after method]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="beforemethod" finished-at="2026-02-02T18:22:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[before method]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test2()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="test2" finished-at="2026-02-02T18:22:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test script 2]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="aftermethod" finished-at="2026-02-02T18:22:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[after method]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="afterclass" finished-at="2026-02-02T18:22:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[after class]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="aftertest" finished-at="2026-02-02T18:22:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[after test]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftersuite()[pri:0, instance:com.learningTestng.ConfiguartionAnnotation@33bc72d1]" started-at="2026-02-02T18:22:23 IST" name="aftersuite" finished-at="2026-02-02T18:22:23 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[after suite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftersuite -->
+      </class> <!-- com.learningTestng.ConfiguartionAnnotation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
